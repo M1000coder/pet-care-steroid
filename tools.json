@@ -1,0 +1,186 @@
+[
+  {
+    "name": "Daily food grams",
+    "unit": "g/day",
+    "fields": [
+      {
+        "label": "Weight (kg)",
+        "default": 18.0
+      },
+      {
+        "label": "Grams per kg/day",
+        "default": 14.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Food bag days",
+    "unit": "days",
+    "fields": [
+      {
+        "label": "Bag (kg)",
+        "default": 12.0
+      },
+      {
+        "label": "Daily food (g)",
+        "default": 250.0
+      }
+    ],
+    "expr": "a*1000/b"
+  },
+  {
+    "name": "Dog age human years",
+    "unit": "human years",
+    "fields": [
+      {
+        "label": "Dog age (years)",
+        "default": 5.0
+      }
+    ],
+    "expr": "16*log(a)+31"
+  },
+  {
+    "name": "Cat age human years",
+    "unit": "human years",
+    "fields": [
+      {
+        "label": "Cat age (years)",
+        "default": 5.0
+      }
+    ],
+    "expr": "24+(a-2)*4"
+  },
+  {
+    "name": "Water intake guide",
+    "unit": "ml/day",
+    "fields": [
+      {
+        "label": "Weight (kg)",
+        "default": 18.0
+      },
+      {
+        "label": "ml per kg",
+        "default": 55.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Monthly care budget",
+    "unit": "\u20ac/month",
+    "fields": [
+      {
+        "label": "Food (\u20ac)",
+        "default": 45.0
+      },
+      {
+        "label": "Vet reserve (\u20ac)",
+        "default": 25.0
+      },
+      {
+        "label": "Extras (\u20ac)",
+        "default": 15.0
+      }
+    ],
+    "expr": "a+b+c"
+  },
+  {
+    "name": "Walk distance weekly",
+    "unit": "km/week",
+    "fields": [
+      {
+        "label": "Km per walk",
+        "default": 3.0
+      },
+      {
+        "label": "Walks per day",
+        "default": 2.0
+      },
+      {
+        "label": "Days",
+        "default": 7.0
+      }
+    ],
+    "expr": "a*b*c"
+  },
+  {
+    "name": "Treat calorie share",
+    "unit": "%",
+    "fields": [
+      {
+        "label": "Treat kcal",
+        "default": 60.0
+      },
+      {
+        "label": "Daily kcal",
+        "default": 900.0
+      }
+    ],
+    "expr": "a/b*100"
+  },
+  {
+    "name": "Weight change",
+    "unit": "%",
+    "fields": [
+      {
+        "label": "Old weight (kg)",
+        "default": 19.0
+      },
+      {
+        "label": "New weight (kg)",
+        "default": 18.0
+      }
+    ],
+    "expr": "(b-a)/a*100"
+  },
+  {
+    "name": "Litter monthly",
+    "unit": "kg/month",
+    "fields": [
+      {
+        "label": "Kg per week",
+        "default": 4.0
+      },
+      {
+        "label": "Weeks",
+        "default": 4.33
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Boarding cost",
+    "unit": "\u20ac",
+    "fields": [
+      {
+        "label": "Nights",
+        "default": 7.0
+      },
+      {
+        "label": "Price/night (\u20ac)",
+        "default": 28.0
+      },
+      {
+        "label": "Extras (\u20ac)",
+        "default": 20.0
+      }
+    ],
+    "expr": "a*b+c"
+  },
+  {
+    "name": "Insurance vs savings",
+    "unit": "\u20ac/year saved",
+    "fields": [
+      {
+        "label": "Premium (\u20ac/month)",
+        "default": 32.0
+      },
+      {
+        "label": "Saved instead (\u20ac/month)",
+        "default": 25.0
+      }
+    ],
+    "expr": "(a-b)*12"
+  }
+]
